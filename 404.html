@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 · context deadline exceeded</title>
+<style>
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: #0b0b0c; color: #ececec; font: 15px/1.7 ui-monospace, "SF Mono", Menlo, monospace;
+    padding: 24px; box-sizing: border-box;
+  }
+  .box { max-width: 520px; }
+  .code { color: #d4ff3a; font-size: 13px; }
+  h1 { font-size: 28px; margin: 8px 0 16px; letter-spacing: -.02em; }
+  p { color: #8a8a8f; margin: 0 0 12px; }
+  a { color: #d4ff3a; }
+</style>
+</head>
+<body>
+  <div class="box">
+    <div class="code">error 404</div>
+    <h1>context deadline exceeded</h1>
+    <p>This page grabbed a lock and never gave it back.</p>
+    <p>I have fixed this kind of bug before. This one I left in on purpose.</p>
+    <p><a href="/">← release the lock and go home</a></p>
+  </div>
+</body>
+</html>
