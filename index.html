@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amit Parameshwar</title>
+<meta name="description" content="Software engineer in Bengaluru. I build AI agents, search and backend systems.">
+<style>
+  :root { --fg: #111; --muted: #777; --bg: #fff; --line: #eee; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #eee; --muted: #888; --bg: #111; --line: #222; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 560px; margin: 0 auto; padding: 72px 24px; }
+  h1 { font-size: 20px; font-weight: 600; margin: 0; }
+  h2 {
+    font-size: 13px; font-weight: 500; color: var(--muted);
+    text-transform: uppercase; letter-spacing: .08em;
+    margin: 48px 0 16px;
+  }
+  p { margin: 0 0 12px; }
+  ul { margin: 0; padding-left: 18px; }
+  li { margin-bottom: 8px; }
+  a { color: inherit; text-underline-offset: 3px; text-decoration-color: var(--muted); }
+  a:hover { text-decoration-color: var(--fg); }
+  .muted { color: var(--muted); }
+  .role { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 8px; }
+  .job + .job { margin-top: 28px; }
+  footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); }
+  footer a { margin-right: 20px; }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Amit Parameshwar</h1>
+  <p class="muted">Software engineer in Bengaluru. I build AI agents, search and backend systems.</p>
+
+  <h2>Work</h2>
+
+  <div class="job">
+    <div class="role"><span>Jumbotail, Software Engineer</span><span class="muted">2022 to now</span></div>
+    <ul>
+      <li>Built AI agents that act as a personal relationship manager for each customer. They help customers who stopped ordering start buying again.</li>
+      <li>Built product search and conversational search. People ask in plain words and find what they need.</li>
+      <li>Cut monthly downtime from 413 minutes to under 1 minute with caching, circuit breakers and rate limits.</li>
+      <li>Wrote a Go service that brought product API latency from 5s to 0.5s.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="role"><span>Trell, Full Stack Engineer</span><span class="muted">2021 to 2022</span></div>
+    <ul>
+      <li>Built a video processing service on ffmpeg and Kafka that publishes 500+ videos an hour.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="role"><span>CartRabbit, NodeJS Intern</span><span class="muted">2020</span></div>
+    <ul>
+      <li>Built payment emails on Redis queues and a search tool on Elasticsearch and DynamoDB.</li>
+    </ul>
+  </div>
+
+  <h2>Open source</h2>
+  <p>Found and fixed a bug in the <a href="https://github.com/neo4j/neo4j-go-driver/pull/540">Neo4j Go driver</a>. A lock was never released when a request timed out, which froze every query.</p>
+
+  <h2>Tools</h2>
+  <p>Go, Python, Java, TypeScript, Elasticsearch, Redis, Kafka, Neo4j, AWS, Kubernetes</p>
+
+  <footer>
+    <a href="mailto:the.amit.parameshwar@gmail.com">Email</a>
+    <a href="https://github.com/DaChartreux">GitHub</a>
+    <a href="https://www.linkedin.com/in/amit-p">LinkedIn</a>
+  </footer>
+
+</main>
+</body>
+</html>
